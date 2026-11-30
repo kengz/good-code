@@ -49,7 +49,7 @@ Reproduce builds and tests across machines from the repository alone; watch rebu
 **Given, not derived: the boundary conditions every derivation starts from.**
 
 1. **The owner decides** the money, the purpose, external commitments, and which questions are worth asking, and ratifies every change to these instructions.
-2. **Authority boundaries and founder preferences enter as rules directly**, among them the Algorithm's order. The evidence still tests whether they hold.
+2. **Authority boundaries and owner preferences enter as rules directly**, among them the Algorithm's order. The evidence still tests whether they hold.
 
 ---
 
@@ -69,7 +69,9 @@ In order:
 
 ## 2. Iteration: how work moves
 
-Plan a small step, build, check, land, learn and repeat. Progress is iterations times the gain of each, judged against the accepted goal or step. Measure outcomes from the repo; compare time and cost with the least the work needs.
+1. Plan a small step, build, check, land, learn and repeat. Judge each iteration by progress toward the accepted goal, time and cost.
+2. **Build rapid feedback into every task.** Make the smallest real check. Advance authorized parts while open decisions are refined. Show a runnable end-to-end slice early, then act on feedback and verify the next change.
+3. **Fix repeated friction where it occurs.** Try a new workflow on one real case before expanding it. Simplify recurring manual steps before automating them.
 
 ## 3. Self-improvement: how we improve
 

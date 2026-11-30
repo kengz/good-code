@@ -52,7 +52,7 @@ Read the `CLAUDE.md` file located in this skill's directory (next to this SKILL.
 Using the template from Step 3, create `AGENTS.md` in the project root, and make `CLAUDE.md` exactly the one line `@AGENTS.md` (Codification item 5 in `PRINCIPLES.md`). If the project already keeps its rules in `CLAUDE.md`, move them into `AGENTS.md`. Write the file in the Communication law's style: numbered lists, one idea per line, nested 4 spaces per level and at most three levels, plain words. The template includes Python and TypeScript as examples. Adapt the language-specific sections to match the detected stack:
 
 1. **Style Guide**: Replace the Python/TypeScript subsections with idiomatic style entries for the detected language(s).
-2. **Project Setup**: Replace with actual setup instructions: package manager commands, build/test/lint scripts found in the project's config files (`package.json` scripts, `Makefile`, `pyproject.toml`, etc.). The Python section in the template shows the level of detail expected.
+2. **Project Setup**: Record the actual setup and local build/test/lint commands from the project configuration. Include the quickest real end-to-end check the project can run. Keep existing project-specific ownership, scope and required hosted checks; do not invent missing commands or gates.
 
 ## Step 5: Confirm
 
